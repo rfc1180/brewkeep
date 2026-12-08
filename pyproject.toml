@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brewkeep"
+version = "0.1.0"
+description = "Safe macOS Homebrew auto-updater and launchd schedule manager with exclusions, dry-run, and structured logs"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "rfc1180", email = "249310609+rfc1180@users.noreply.github.com"},
+]
+keywords = ["homebrew", "macos", "launchd", "automation", "cli", "packages"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+brewkeep = "brewkeep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
