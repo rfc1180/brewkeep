@@ -1,5 +1,8 @@
 # brewkeep
 
+[![CI](https://github.com/rfc1180/brewkeep/actions/workflows/ci.yml/badge.svg)](https://github.com/rfc1180/brewkeep/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Safe macOS Homebrew auto-updater and `launchd` schedule manager with package exclusions, dry-run previews, structured JSONL logs, and zero external dependencies.
 
 ## Problem & Solution
@@ -15,6 +18,10 @@ Running `brew upgrade` unattended can unexpectedly upgrade databases, language r
 ## Installation
 
 ```bash
+# Try instantly without installing (requires uv)
+uvx --from git+https://github.com/rfc1180/brewkeep.git brewkeep --help
+
+# Or install permanently
 pip install git+https://github.com/rfc1180/brewkeep.git@v0.1.0
 ```
 
@@ -53,6 +60,11 @@ brewkeep schedule remove
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
+
+## Related
+
+- [cronpeek](https://github.com/rfc1180/cronpeek) — cron expression explainer & crontab collision detector
+- [portkill](https://github.com/rfc1180/portkill) — inspect listening ports with project directory & free them safely
 
 ## License
 
